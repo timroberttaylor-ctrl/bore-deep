@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 3198553c408ddfa4f88c39b55a6b721c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1748511763418736436
+    second: MiningProps_0
+  - first:
+      213: -7165454175230230181
+    second: MiningProps_1
+  - first:
+      213: 5787733494134399505
+    second: MiningProps_2
+  - first:
+      213: -8972047514321463645
+    second: MiningProps_3
+  - first:
+      213: 4869555622790064746
+    second: MiningProps_4
+  - first:
+      213: 8490861346954432844
+    second: MiningProps_5
+  - first:
+      213: -4915475005600831544
+    second: MiningProps_6
+  - first:
+      213: -1754768317492083928
+    second: MiningProps_7
+  - first:
+      213: -3677105538114587777
+    second: MiningProps_8
+  - first:
+      213: 8910991771038648387
+    second: MiningProps_9
+  - first:
+      213: 2077235501270221532
+    second: MiningProps_10
+  - first:
+      213: -3698433723953113475
+    second: MiningProps_11
+  - first:
+      213: -3989071259261995508
+    second: MiningProps_12
+  - first:
+      213: 5044601081546395330
+    second: MiningProps_13
+  - first:
+      213: 1964937681177735267
+    second: MiningProps_14
+  - first:
+      213: -3665997241834993413
+    second: MiningProps_15
+  - first:
+      213: 4814855954685521991
+    second: MiningProps_16
+  - first:
+      213: -4131723667595525310
+    second: MiningProps_17
+  - first:
+      213: -3073324804927670921
+    second: MiningProps_18
+  - first:
+      213: 524296466915763941
+    second: MiningProps_19
+  - first:
+      213: -534324711589586301
+    second: MiningProps_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MiningProps_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 223
+        width: 136
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4376a205f26f34810800000000000000
+      internalID: 1748511763418736436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 223
+        width: 161
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51001f44613f8c90800000000000000
+      internalID: -7165454175230230181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_2
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 223
+        width: 78
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112e28cb2f8225050800000000000000
+      internalID: 5787733494134399505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_3
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 223
+        width: 189
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a651f85252ec7380800000000000000
+      internalID: -8972047514321463645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a6866f903249340800000000000000
+      internalID: 4869555622790064746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c415056986995d570800000000000000
+      internalID: 8490861346954432844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_6
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7e9d49689b8cbb0800000000000000
+      internalID: -4915475005600831544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_7
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82346cc238fc5a7e0800000000000000
+      internalID: -1754768317492083928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73fe07cefb48fcc0800000000000000
+      internalID: -3677105538114587777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_9
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 127
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3480035adc33aab70800000000000000
+      internalID: 8910991771038648387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_10
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 143
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2ca08cea2d3dc10800000000000000
+      internalID: 2077235501270221532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_11
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 143
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76137a8f168cacc0800000000000000
+      internalID: -3698433723953113475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 31
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06f7ff13d8f3a8c0800000000000000
+      internalID: -3989071259261995508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_13
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 31
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cecf1bc4f5020640800000000000000
+      internalID: 5044601081546395330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_14
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 31
+        width: 108
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360f06c096cd44b10800000000000000
+      internalID: 1964937681177735267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_15
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 31
+        width: 165
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf80ddc8ee2cf1dc0800000000000000
+      internalID: -3665997241834993413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_16
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 79
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74074b70bfdc1d240800000000000000
+      internalID: 4814855954685521991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_17
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 79
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24305e2173b29a6c0800000000000000
+      internalID: -4131723667595525310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 31
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775b3e28f5b5955d0800000000000000
+      internalID: -3073324804927670921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_19
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 31
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6a18bdbdca64700800000000000000
+      internalID: 524296466915763941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiningProps_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a5dfa7182b598f0800000000000000
+      internalID: -534324711589586301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MiningProps_0: 1748511763418736436
+      MiningProps_1: -7165454175230230181
+      MiningProps_10: 2077235501270221532
+      MiningProps_11: -3698433723953113475
+      MiningProps_12: -3989071259261995508
+      MiningProps_13: 5044601081546395330
+      MiningProps_14: 1964937681177735267
+      MiningProps_15: -3665997241834993413
+      MiningProps_16: 4814855954685521991
+      MiningProps_17: -4131723667595525310
+      MiningProps_18: -3073324804927670921
+      MiningProps_19: 524296466915763941
+      MiningProps_2: 5787733494134399505
+      MiningProps_20: -534324711589586301
+      MiningProps_3: -8972047514321463645
+      MiningProps_4: 4869555622790064746
+      MiningProps_5: 8490861346954432844
+      MiningProps_6: -4915475005600831544
+      MiningProps_7: -1754768317492083928
+      MiningProps_8: -3677105538114587777
+      MiningProps_9: 8910991771038648387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
