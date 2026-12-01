@@ -20,7 +20,9 @@ public class GameHUD : MonoBehaviour
     public void Notify(string msg)
     {
         message = msg;
-        messageUntil = Time.realtimeSinceStartup + 2.5f;
+        // Short messages stay 2.5 s; longer radio transmissions stay up long enough to read (max 8 s).
+        float seconds = Mathf.Clamp(2.5f + msg.Length * 0.05f, 2.5f, 8f);
+        messageUntil = Time.realtimeSinceStartup + seconds;
     }
 
     void OnGUI()

@@ -36,17 +36,16 @@ public class GameBootstrap : MonoBehaviour
         world = worldGo.AddComponent<WorldGrid>();
         world.Generate(Seed);
 
-        // Surface station visual (placeholder rectangle)
+        // Surface station: drawn sprite, 5 x 5.5 world units
         var stationGo = new GameObject("Surface Station");
         stationGo.transform.position = new Vector3(0f, 3.25f, 0f);
-        stationGo.transform.localScale = new Vector3(5f, 5.5f, 1f);
         var ssr = stationGo.AddComponent<SpriteRenderer>();
-        ssr.sprite = TileArt.Pixel(new Color(0.35f, 0.40f, 0.50f, 0.6f));
+        ssr.sprite = TileArt.Station();
         ssr.sortingOrder = -1;
 
         // Vehicle
         var pGo = new GameObject("Vehicle");
-        pGo.transform.position = new Vector3(0f, 0.9f, 0f);
+        pGo.transform.position = new Vector3(0f, SurfaceStation.SpawnY, 0f);
         var psr = pGo.AddComponent<SpriteRenderer>();
         psr.sprite = TileArt.Vehicle();
         psr.sortingOrder = 5;
@@ -58,6 +57,8 @@ public class GameBootstrap : MonoBehaviour
         hud = hudGo.AddComponent<GameHUD>();
         hud.Player = player;
         player.Notify = hud.Notify;
+        player.LoadProgress();
+        Transmissions.Once("intro", hud.Notify);
     }
 
     void Update()

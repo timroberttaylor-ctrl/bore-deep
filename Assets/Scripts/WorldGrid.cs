@@ -105,6 +105,7 @@ public class WorldGrid : MonoBehaviour
 
     bool IsSolidAt(float x, float y)
     {
+        if (SurfaceStation.InApron(x, y)) return true;
         Vector2Int cell = WorldToCell(new Vector2(x, y));
         return TileData.IsSolid(GetTile(cell.x, cell.y));
     }
